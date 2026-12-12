@@ -653,6 +653,9 @@ Thanks to the ModShardTeam for ModShardLauncher, and to the Stoneshard Mod Hub c
 
 [b]  Changelog (recent)[/b]
 
+0.2.25
+• Add known base recipe to smelt silver ingots (2 nuggets).
+
 0.2.24
 • Rebuild package for ModShardLauncher Enhanced / Nexus .sml release.
 
@@ -663,9 +666,6 @@ Thanks to the ModShardTeam for ModShardLauncher, and to the Stoneshard Mod Hub c
 
 0.2.22
 • Rebuild for Nexus.
-
-0.2.21
-• Drug Dealer stock: add recipe scrolls; refresh shop descriptions.
 
 [b]  Support[/b]
 

@@ -88,6 +88,9 @@ Thanks to the ModShardTeam for ModShardLauncher, and to the Stoneshard Mod Hub c
 
 [b]  Changelog (recent)[/b]
 
+1.24.0
+• Dark Bolt: base damage scales with Willpower and Magic Power (buff tooltip aligned).
+
 1.23.0
 • Wraith Summoning: Syndicate-style ally AI (like skeletons) so wraiths stop alerting on / attacking the player.
 
@@ -96,10 +99,6 @@ Thanks to the ModShardTeam for ModShardLauncher, and to the Stoneshard Mod Hub c
 
 1.21.0
 • Rebuild for Nexus.
-
-1.20.0
-• Wraith Summoning: refreshed skill icon from new art.
-• Regenerated skill-tree preview assets.
 
 [b]  Support[/b]
 
