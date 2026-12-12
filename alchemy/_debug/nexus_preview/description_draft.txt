@@ -36,7 +36,7 @@ Tip: Back up your saves before using mods. If MSL appears frozen while loading t
 
 • Study / reverse-engineer — place 3 of the same product + any gem in a cooking pot or craft station to learn that recipe (works for elixirs, flasks, coatings, and scrolls)
 
-• Spirit, blank scrolls, and metal smelting (copper/iron/gold nuggets → ingots) are known from the start; Bottle of Oil still uses a schematic
+• Spirit, blank scrolls, and metal smelting (copper/iron/silver/gold nuggets → ingots) are known from the start; Bottle of Oil still uses a schematic
 
 • Compatible in principle with other MSL mods (load order / conflicts not guaranteed)
 
@@ -62,7 +62,7 @@ Coatings
 
 Metal & scrolls
 
-• Smelt 2 nuggets → copper / iron / gold ingot at a workbench (known from start)
+• Smelt 2 nuggets → copper / iron / silver / gold ingot at a workbench (known from start)
 
 • Craft blank scrolls from hemp; Identification, Disenchantment, and Enchantment scrolls from blank scroll + reagents
 
@@ -558,6 +558,12 @@ Copper Nugget[/td]
 Cost: 66[/td]
 [td]Iron Nugget
 Iron Nugget[/td]
+[/tr]
+[tr][td][b]Silver Ingot[/b][/td]
+[td]A bar of refined silver. Jewelers and merchants value it for coin and fittings.
+Cost: 132[/td]
+[td]Silver Nugget
+Silver Nugget[/td]
 [/tr]
 [tr][td][b]Gold Ingot[/b]
 [img]https://raw.githubusercontent.com/mailtosmyk/vs_stoneshard_mods/develop/alchemy/Sprites/s_inv_gold_ingot_0.png[/img][/td]
