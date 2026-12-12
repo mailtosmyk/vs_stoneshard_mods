@@ -1498,6 +1498,13 @@
       "price": 60,
       "description": "Doesn't contain a whole lot of silver, so you won't get much from selling it.",
       "effects": []
+    },
+    {
+      "id": "silver_ingot",
+      "name": "Silver Ingot",
+      "price": 132,
+      "description": "A bar of refined silver. Jewelers and merchants value it for coin and fittings.",
+      "effects": []
     }
   ],
   "medicine": [
@@ -4050,6 +4057,17 @@
       "ingredients_cost": 160,
       "recipe_cost": 160,
       "elixir_cost": 176
+    },
+    {
+      "ingredients": [
+        "silver_nugget",
+        "silver_nugget"
+      ],
+      "enabled": true,
+      "elixir": "silver_ingot",
+      "ingredients_cost": 120,
+      "recipe_cost": 120,
+      "elixir_cost": 132
     },
     {
       "ingredients": [

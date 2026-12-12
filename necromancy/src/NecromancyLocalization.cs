@@ -504,11 +504,11 @@ public static class NecromancyLocalization
             },
             new Dictionary<ModLanguage, string>
             {
-                { ModLanguage.English, "Shoots a bolt of dark energy, dealing ~ur~8 Unholy Damage~/~ with Accuracy.##If the spell hits the target, burns its Energy for ~lg~33%~/~ of the damage dealt and replenishes the same amount of Energy to the caster.##Grants Unholy Damage for ~w~8 turns~/~.##This effect doesn't stack." },
-                { ModLanguage.Japanese, "暗黒エネルギーのボルトを放ち、命中時に~ur~8の不浄ダメージ~/~を与える。##命中すると、与ダメージの~lg~33%~/~分のエネルギーを焼き、同量を術者に回復する。##~w~8ターン~/~の間、不浄ダメージを付与する。##この効果は重複しない。" },
-                { ModLanguage.Chinese, "射出一道黑暗能量箭，造成~ur~8点邪秽伤害~/~（需命中）。##若命中目标，按其受到伤害的~lg~33%~/~燃烧能量，并将等量能量回复给施法者。##赋予邪秽伤害，持续~w~8回合~/~。##此效果不叠加。" },
-                { ModLanguage.German, "Schießt einen Blitz dunkler Energie, der ~ur~8 Unheiligen Schaden~/~ mit Treffergenauigkeit verursacht.##Bei einem Treffer verbrennt der Zauber ~lg~33%~/~ des verursachten Schadens als Energie und stellt dem Wirker denselben Betrag wieder her.##Gewährt Unheiligen Schaden für ~w~8 Züge~/~.##Dieser Effekt stapelt nicht." },
-                { ModLanguage.Russian, "Выпускает заряд тёмной энергии, наносящий ~ur~8 урона нечестием~/~ с учётом точности.##При попадании сжигает энергию цели в размере ~lg~33%~/~ от нанесённого урона и восстанавливает столько же энергии заклинателю.##Даёт урон нечестием на ~w~8 ходов~/~.##Эффект не стакается." },
+                { ModLanguage.English, "Shoots a bolt of dark energy, dealing ~ur~Unholy Damage~/~ with Accuracy.##Base damage scales with Willpower (starts at ~w~8~/~) and Magic Power.##If the spell hits the target, burns its Energy for ~lg~33%~/~ of the damage dealt and replenishes the same amount of Energy to the caster.##Grants Unholy Damage for ~w~8 turns~/~.##This effect doesn't stack." },
+                { ModLanguage.Japanese, "暗黒エネルギーのボルトを放ち、命中時に~ur~不浄ダメージ~/~を与える。##基本ダメージは意志（開始~w~8~/~）と魔力で増加。##命中すると、与ダメージの~lg~33%~/~分のエネルギーを焼き、同量を術者に回復する。##~w~8ターン~/~の間、不浄ダメージを付与する。##この効果は重複しない。" },
+                { ModLanguage.Chinese, "射出一道黑暗能量箭，造成~ur~邪秽伤害~/~（需命中）。##基础伤害随意志力（起始~w~8~/~）与魔法强度提升。##若命中目标，按其受到伤害的~lg~33%~/~燃烧能量，并将等量能量回复给施法者。##赋予邪秽伤害，持续~w~8回合~/~。##此效果不叠加。" },
+                { ModLanguage.German, "Schießt einen Blitz dunkler Energie, der ~ur~Unheiligen Schaden~/~ mit Treffergenauigkeit verursacht.##Grundschaden skaliert mit Willenskraft (Start ~w~8~/~) und Magischer Kraft.##Bei einem Treffer verbrennt der Zauber ~lg~33%~/~ des verursachten Schadens als Energie und stellt dem Wirker denselben Betrag wieder her.##Gewährt Unheiligen Schaden für ~w~8 Züge~/~.##Dieser Effekt stapelt nicht." },
+                { ModLanguage.Russian, "Выпускает заряд тёмной энергии, наносящий ~ur~урон нечестием~/~ с учётом точности.##Базовый урон растёт с Силой воли (от ~w~8~/~) и Магической силой.##При попадании сжигает энергию цели в размере ~lg~33%~/~ от нанесённого урона и восстанавливает столько же энергии заклинателю.##Даёт урон нечестием на ~w~8 ходов~/~.##Эффект не стакается." },
             });
         RegisterSkillLocalization(
             "bone_ward",

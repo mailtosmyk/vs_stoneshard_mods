@@ -1,6 +1,9 @@
 if ((!instance_exists(owner)) || (!instance_exists(target)))
     return;
-Unholy_Damage = 8
+var _wil = owner.WIL
+// Base 8; +1 per 5 WIL (cap 20). Scales with Magic Power (see Other_17 tooltip).
+var _base = clamp(8 + floor(_wil / 5), 8, 20)
+Unholy_Damage = max(1, math_round((_base * owner.Magic_Power) * 0.01))
 event_inherited()
 if (damage_done > 0)
 {

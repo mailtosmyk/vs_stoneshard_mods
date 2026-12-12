@@ -1,3 +1,6 @@
+1.24.0
+- Dark Bolt: base damage scales with Willpower and Magic Power (buff tooltip aligned).
+
 1.23.0
 - Wraith Summoning: Syndicate-style ally AI (like skeletons) so wraiths stop alerting on / attacking the player.
 

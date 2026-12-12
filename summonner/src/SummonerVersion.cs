@@ -6,5 +6,5 @@ namespace Summoner;
 /// </summary>
 internal static class SummonerVersion
 {
-    internal const string Value = "0.14.0";
+    internal const string Value = "0.15.0";
 }

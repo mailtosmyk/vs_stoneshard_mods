@@ -11,7 +11,7 @@ Type: Active
 Level: 1
 Requirements: None (entry skill)
 Image: s_desecration
-Description: Shoots a bolt of dark energy, dealing 8 Unholy Damage with Accuracy. If the spell hits the target, burns its Energy for 33% of the damage dealt and replenishes the same amount of Energy to the caster. Grants Unholy Damage for 8 turns. This effect doesn't stack.
+Description: Shoots a bolt of dark energy, dealing Unholy Damage with Accuracy. Base damage scales with Willpower (starts at 8) and Magic Power. If the spell hits the target, burns its Energy for 33% of the damage dealt and replenishes the same amount of Energy to the caster. Grants Unholy Damage for 8 turns. This effect doesn't stack.
 
 Name: Bone Ward
 Type: Active

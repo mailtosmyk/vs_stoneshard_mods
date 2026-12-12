@@ -88,11 +88,16 @@ internal static class AlchemyItems
     }
 
     /// <summary>
-    /// Align vanilla iron_ingot sell price with the nugget×2+10% smelting economy.
+    /// Align vanilla ingot sell prices with the nugget×2+10% smelting economy.
     /// </summary>
     static void PatchVanillaMaterialPrices()
     {
-        const string id = "iron_ingot";
+        foreach (var id in new[] { "iron_ingot", "silver_ingot" })
+            PatchVanillaIngotPrice(id);
+    }
+
+    static void PatchVanillaIngotPrice(string id)
+    {
         if (!AlchemyCatalog.Root.Ore.Any(o =>
                 string.Equals(o.Id, id, StringComparison.OrdinalIgnoreCase) && o.Price is int))
             return;
@@ -101,9 +106,20 @@ internal static class AlchemyItems
             .First(o => string.Equals(o.Id, id, StringComparison.OrdinalIgnoreCase))
             .Price!.Value;
 
+        var vanillaPrices = id switch
+        {
+            "iron_ingot" => "70;70",
+            "silver_ingot" => "120;120",
+            _ => null,
+        };
+        if (vanillaPrices is null)
+            return;
+
+        var needle = $"{id};;{vanillaPrices};";
+        var replacement = $"{id};;{price};{price};";
         Msl.LoadGML("gml_GlobalScript_table_items_stats")
             .Apply(lines => lines.Select(line =>
-                line.Replace("iron_ingot;;70;70;", $"iron_ingot;;{price};{price};", StringComparison.Ordinal)))
+                line.Replace(needle, replacement, StringComparison.Ordinal)))
             .Save();
     }
 

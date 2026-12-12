@@ -227,7 +227,8 @@ internal sealed class AlchemyJsonRoot
         var materialOutcome =
             products.TryGetValue(elixir, out var product)
                 && product.Kind == AlchemyProductKind.Material
-            || string.Equals(elixir, "iron_ingot", StringComparison.OrdinalIgnoreCase);
+            || string.Equals(elixir, "iron_ingot", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(elixir, "silver_ingot", StringComparison.OrdinalIgnoreCase);
         var blankScroll = string.Equals(elixir, "blank_scroll", StringComparison.OrdinalIgnoreCase);
         var scrollOutcome = blankScroll
             || elixir.StartsWith("scroll_", StringComparison.OrdinalIgnoreCase);

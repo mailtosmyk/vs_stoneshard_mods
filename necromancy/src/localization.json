@@ -27,11 +27,11 @@
         "Russian": "Тёмный заряд"
       },
       "description": {
-        "English": "Shoots a bolt of dark energy, dealing 8 Unholy Damage with Accuracy. If the spell hits the target, burns its Energy for 33% of the damage dealt and replenishes the same amount of Energy to the caster. Grants Unholy Damage for 8 turns. This effect doesn't stack.",
-        "Japanese": "暗黒エネルギーのボルトを放ち、命中時に8の不浄ダメージを与える。命中すると、与ダメージの33%分のエネルギーを焼き、同量を術者に回復する。8ターンの間、不浄ダメージを付与する。この効果は重複しない。",
-        "Chinese": "射出一道黑暗能量箭，造成8点邪秽伤害（需命中）。若命中目标，按其受到伤害的33%燃烧能量，并将等量能量回复给施法者。赋予邪秽伤害，持续8回合。此效果不叠加。",
-        "German": "Schießt einen Blitz dunkler Energie, der 8 Unheiligen Schaden mit Treffergenauigkeit verursacht. Bei einem Treffer verbrennt der Zauber 33% des verursachten Schadens als Energie und stellt dem Wirker denselben Betrag wieder her. Gewährt Unheiligen Schaden für 8 Züge. Dieser Effekt stapelt nicht.",
-        "Russian": "Выпускает заряд тёмной энергии, наносящий 8 урона нечестием с учётом точности. При попадании сжигает энергию цели в размере 33% от нанесённого урона и восстанавливает столько же энергии заклинателю. Даёт урон нечестием на 8 ходов. Эффект не стакается."
+        "English": "Shoots a bolt of dark energy, dealing Unholy Damage with Accuracy. Base damage scales with Willpower (starts at 8) and Magic Power. If the spell hits the target, burns its Energy for 33% of the damage dealt and replenishes the same amount of Energy to the caster. Grants Unholy Damage for 8 turns. This effect doesn't stack.",
+        "Japanese": "暗黒エネルギーのボルトを放ち、命中時に不浄ダメージを与える。基本ダメージは意志（開始8）と魔力で増加。命中すると、与ダメージの33%分のエネルギーを焼き、同量を術者に回復する。8ターンの間、不浄ダメージを付与する。この効果は重複しない。",
+        "Chinese": "射出一道黑暗能量箭，造成邪秽伤害（需命中）。基础伤害随意志力（起始8）与魔法强度提升。若命中目标，按其受到伤害的33%燃烧能量，并将等量能量回复给施法者。赋予邪秽伤害，持续8回合。此效果不叠加。",
+        "German": "Schießt einen Blitz dunkler Energie, der Unheiligen Schaden mit Treffergenauigkeit verursacht. Grundschaden skaliert mit Willenskraft (Start 8) und Magischer Kraft. Bei einem Treffer verbrennt der Zauber 33% des verursachten Schadens als Energie und stellt dem Wirker denselben Betrag wieder her. Gewährt Unheiligen Schaden für 8 Züge. Dieser Effekt stapelt nicht.",
+        "Russian": "Выпускает заряд тёмной энергии, наносящий урон нечестием с учётом точности. Базовый урон растёт с Силой воли (от 8) и Магической силой. При попадании сжигает энергию цели в размере 33% от нанесённого урона и восстанавливает столько же энергии заклинателю. Даёт урон нечестием на 8 ходов. Эффект не стакается."
       },
       "magicPhrase": {
         "English": "In Nag Zur...",
