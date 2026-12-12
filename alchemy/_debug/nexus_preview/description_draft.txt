@@ -559,7 +559,8 @@ Cost: 66[/td]
 [td]Iron Nugget
 Iron Nugget[/td]
 [/tr]
-[tr][td][b]Silver Ingot[/b][/td]
+[tr][td][b]Silver Ingot[/b]
+[img]https://raw.githubusercontent.com/mailtosmyk/vs_stoneshard_mods/develop/alchemy/Sprites/s_inv_silver_ingot_0.png[/img][/td]
 [td]A bar of refined silver. Jewelers and merchants value it for coin and fittings.
 Cost: 132[/td]
 [td]Silver Nugget
