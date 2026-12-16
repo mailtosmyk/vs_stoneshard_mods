@@ -10,7 +10,7 @@
         "projectUniqueName": "/home/vitali/Mods/vs_stoneshard_mods/summonner/Summoner.csproj",
         "projectName": "Summoner",
         "projectPath": "/home/vitali/Mods/vs_stoneshard_mods/summonner/Summoner.csproj",
-        "packagesPath": "/home/vitali/.nuget/packages/",
+        "packagesPath": "/tmp/cursor-sandbox-cache/b347d894521e02693bb194d9f1ea3a2c/nuget",
         "outputPath": "/home/vitali/Mods/vs_stoneshard_mods/summonner/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [

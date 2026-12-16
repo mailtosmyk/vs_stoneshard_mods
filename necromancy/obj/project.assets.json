@@ -8,7 +8,7 @@
     "net6.0": []
   },
   "packageFolders": {
-    "/home/vitali/.nuget/packages/": {}
+    "/tmp/cursor-sandbox-cache/b347d894521e02693bb194d9f1ea3a2c/nuget": {}
   },
   "project": {
     "version": "1.0.0",
@@ -16,7 +16,7 @@
       "projectUniqueName": "/home/vitali/Mods/vs_stoneshard_mods/necromancy/Necromancy.csproj",
       "projectName": "Necromancy",
       "projectPath": "/home/vitali/Mods/vs_stoneshard_mods/necromancy/Necromancy.csproj",
-      "packagesPath": "/home/vitali/.nuget/packages/",
+      "packagesPath": "/tmp/cursor-sandbox-cache/b347d894521e02693bb194d9f1ea3a2c/nuget",
       "outputPath": "/home/vitali/Mods/vs_stoneshard_mods/necromancy/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
