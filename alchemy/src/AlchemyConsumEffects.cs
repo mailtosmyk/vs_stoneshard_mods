@@ -41,10 +41,14 @@ internal static class AlchemyConsumEffects
     const int ColNatureResistance = 72;
     const int ColMagicResistance = 73;
     const int ColFireResistance = 78;
+    const int ColPoisonResistance = 80;
     const int ColFrostResistance = 82;
+    const int ColPoisoningChance = 89;
+    const int ColPoisoningDuration = 90;
     const int ColSlingAmmo = 92;
     const int ColIsLiquid = 94;
     const int ColBottle = 99;
+    const int ColToxicityResistance = 27;
 
     static readonly Dictionary<string, int> InstantKeys = new(StringComparer.OrdinalIgnoreCase)
     {
@@ -83,6 +87,15 @@ internal static class AlchemyConsumEffects
         ["add_magic_resistance"] = ColMagicResistance,
         ["add_fire_resistance"] = ColFireResistance,
         ["add_frost_resistance"] = ColFrostResistance,
+        ["add_poison_resistance"] = ColPoisonResistance,
+        ["add_intoxication_resistance"] = ColToxicityResistance,
+        ["add_poisoning_chance"] = ColPoisoningChance,
+        ["add_poisoning_duration"] = ColPoisoningDuration,
+        ["throw_fire_damage"] = ColWeaponDamage,
+        ["throw_poison_damage"] = ColWeaponDamage,
+        ["throw_caustic_damage"] = ColWeaponDamage,
+        ["coat_weapon_fire_damage"] = ColWeaponDamage,
+        ["coat_weapon_poison_damage"] = ColWeaponDamage,
     };
 
     public static void Patch()
@@ -99,7 +112,21 @@ internal static class AlchemyConsumEffects
     static Dictionary<string, Dictionary<int, string>> BuildPatches()
     {
         var result = new Dictionary<string, Dictionary<int, string>>(StringComparer.OrdinalIgnoreCase);
-        foreach (var dto in AlchemyCatalog.Root.Elixirs)
+        foreach (var dto in CustomProductsWithEffects())
+        {
+            var id = dto.Id!;
+            var cols = MapEffects(dto.Effects!);
+            ApplyKindFlags(dto, cols);
+            result[id] = cols;
+        }
+
+        return result;
+    }
+
+    static IEnumerable<AlchemyProductDto> CustomProductsWithEffects()
+    {
+        var root = AlchemyCatalog.Root;
+        foreach (var dto in root.Elixirs.Concat(root.Throwables).Concat(root.Coatings))
         {
             if (string.IsNullOrWhiteSpace(dto.Id) || string.IsNullOrWhiteSpace(dto.Icon))
                 continue;
@@ -107,16 +134,30 @@ internal static class AlchemyConsumEffects
                 continue;
             if (dto.Effects is null || dto.Effects.Count == 0)
                 continue;
+            yield return dto;
+        }
+    }
 
-            var cols = MapEffects(dto.Effects);
-            // Drinkable glassware flags matching vanilla aqua_vitae / essence.
+    static void ApplyKindFlags(AlchemyProductDto dto, Dictionary<int, string> cols)
+    {
+        if (AlchemyCatalog.CustomProducts.TryGetValue(dto.Id!, out var product)
+            && product.Kind is AlchemyProductKind.Throwable)
+        {
             cols.TryAdd(ColSlingAmmo, "1");
-            cols.TryAdd(ColIsLiquid, "1");
             cols.TryAdd(ColBottle, "1");
-            result[dto.Id] = cols;
+            return;
         }
 
-        return result;
+        if (AlchemyCatalog.CustomProducts.TryGetValue(dto.Id!, out var coating)
+            && coating.Kind is AlchemyProductKind.Coating)
+        {
+            cols.TryAdd(ColBottle, "1");
+            return;
+        }
+
+        cols.TryAdd(ColSlingAmmo, "1");
+        cols.TryAdd(ColIsLiquid, "1");
+        cols.TryAdd(ColBottle, "1");
     }
 
     static Dictionary<int, string> MapEffects(List<Dictionary<string, JsonElement>> effects)

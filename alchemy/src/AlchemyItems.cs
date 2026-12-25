@@ -82,8 +82,9 @@ internal static class AlchemyItems
                     : $"An alchemical preparation: {product.Name}."
                 : product.Description;
 
-            // consum_name / consum_mid (effects) / consum_desc
-            InjectLocalization(product.Id, product.Name, desc, desc);
+            // consum_name / consum_mid (effects) / consum_desc — never put flavor text in consum_mid.
+            var effectMid = AlchemyEffectMid.ForProduct(product);
+            InjectLocalization(product.Id, product.Name, effectMid, desc);
         }
     }
 
@@ -306,24 +307,24 @@ internal static class AlchemyItems
         return Math.Clamp(recipe.RecipeCost, 25, 500);
     }
 
-    static void InjectLocalization(string id, string name, string type, string description)
+    static void InjectLocalization(string id, string name, string consumMid, string consumDesc)
     {
         var nameDict = new Dictionary<ModLanguage, string>
         {
             { ModLanguage.English, name },
             { ModLanguage.Russian, name },
         };
-        var typeDict = new Dictionary<ModLanguage, string>
+        var midDict = new Dictionary<ModLanguage, string>
         {
-            { ModLanguage.English, type },
-            { ModLanguage.Russian, type },
+            { ModLanguage.English, consumMid },
+            { ModLanguage.Russian, consumMid },
         };
         var descDict = new Dictionary<ModLanguage, string>
         {
-            { ModLanguage.English, description },
-            { ModLanguage.Russian, description },
+            { ModLanguage.English, consumDesc },
+            { ModLanguage.Russian, consumDesc },
         };
-        Msl.InjectTableItemLocalization(id, nameDict, typeDict, descDict);
+        Msl.InjectTableItemLocalization(id, nameDict, midDict, descDict);
     }
 
     /// <summary>

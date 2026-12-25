@@ -168,7 +168,8 @@ internal sealed class AlchemyJsonRoot
                 dto.Description ?? "",
                 dto.Icon,
                 dto.Price ?? 0,
-                kind);
+                kind,
+                dto.Effects);
         }
     }
 
@@ -185,7 +186,8 @@ internal sealed class AlchemyJsonRoot
                 dto.Description ?? "",
                 dto.Icon,
                 dto.Price ?? 0,
-                AlchemyProductKind.Material);
+                AlchemyProductKind.Material,
+                dto.Effects);
         }
     }
 
@@ -207,7 +209,8 @@ internal sealed class AlchemyJsonRoot
                 dto.Description ?? "",
                 dto.Icon,
                 dto.Price ?? 0,
-                AlchemyProductKind.Scroll);
+                AlchemyProductKind.Scroll,
+                dto.Effects);
         }
     }
 
@@ -284,7 +287,8 @@ internal sealed record AlchemyProduct(
     string Description,
     string Icon,
     int Price,
-    AlchemyProductKind Kind);
+    AlchemyProductKind Kind,
+    List<Dictionary<string, System.Text.Json.JsonElement>>? Effects = null);
 
 internal sealed record AlchemyRecipe(
     string Elixir,
