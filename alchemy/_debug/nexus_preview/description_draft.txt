@@ -661,6 +661,9 @@ Thanks to the ModShardTeam for ModShardLauncher, and to the Stoneshard Mod Hub c
 [b]  Changelog (recent)[/b]
 
 0.2.25
+• Drinkable elixirs: populate consum_mid with formatted stat lines and turn counts (fixes tooltips that only showed good_pt labels like Stoneskin).
+• Fix custom elixir/tool tooltips: flavor text only in description; effect line from stats or formatted consum_mid (no duplicate prose).
+• Map throwable/coating and extra resistance stats into items_stats for tooltip/gameplay.
 • Add known base recipe to smelt silver ingots (2 nuggets).
 
 0.2.24
